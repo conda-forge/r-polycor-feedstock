@@ -3,7 +3,7 @@
 
 package:
   name: r-polycor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 618e9548f5a63b8487a5aa62d5b9bab8c7e845c693a04986608dcf03f6951f5a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
